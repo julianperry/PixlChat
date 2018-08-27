@@ -2,7 +2,7 @@
 
 A simple chat room where participants communicate via hand-drawn pixel art images instead of text. Made in Node.js and forked from socket.io chatroom example
 
-The server sends data between clients by encoding the pixel art canvas to a base64 jpeg image and sending the resulting string.
+The server sends data between clients by encoding the pixel art canvas element to a base64 jpeg image and sending the resulting string.
 
 ## How to use
 
