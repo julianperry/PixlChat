@@ -24,7 +24,7 @@ on website load.
 - Users can send their art canvas by pressing Enter
 - Leave/Join notifications
 
-##To-Do
+## To-Do
 
 - **Reinforce XSS security**
 - **Moderation features**
